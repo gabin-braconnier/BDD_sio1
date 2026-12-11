@@ -1,0 +1,171 @@
+{
+  "Nom": "\u00E9space",
+  "Version": 1,
+  "Entites": [
+    {
+      "Id": "34224283-63d1-4e55-a564-af2e328a7677",
+      "Nom": "CORPS CELESTE",
+      "X": 490,
+      "Y": 400,
+      "Attributs": [
+        {
+          "Nom": "idCorps",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        }
+      ]
+    },
+    {
+      "Id": "33367cbd-2a1f-4f50-bcbb-1004110a1094",
+      "Nom": "SYSTHEME SOLAIRE",
+      "X": 470,
+      "Y": 120,
+      "Attributs": [
+        {
+          "Nom": "idSysteme",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        }
+      ]
+    },
+    {
+      "Id": "9fc4552c-aa10-4224-be2e-4db008827c49",
+      "Nom": "PLANET ROCHEUSE",
+      "X": 60,
+      "Y": 590,
+      "Attributs": [
+        {
+          "Nom": "idPlan\u00E9teRocheuse",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        }
+      ]
+    },
+    {
+      "Id": "e4380171-a100-4792-9870-bb495495405e",
+      "Nom": "\u00C9TOILE",
+      "X": 860,
+      "Y": 510,
+      "Attributs": [
+        {
+          "Nom": "id\u00C9toile",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        }
+      ]
+    },
+    {
+      "Id": "01085a17-b37c-4c15-9f7e-a8ac6b736dd6",
+      "Nom": "PLAN\u00C9TE GAZEUSE",
+      "X": 700,
+      "Y": 570,
+      "Attributs": [
+        {
+          "Nom": "idPlan\u00E9tesGazeuse",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        }
+      ]
+    },
+    {
+      "Id": "31b9a5aa-ab41-4887-9b63-f0ebef4cf150",
+      "Nom": "PLAN\u00C9TE NAINE",
+      "X": 200,
+      "Y": 470,
+      "Attributs": [
+        {
+          "Nom": "idPlan\u00E9teNaine",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        }
+      ]
+    },
+    {
+      "Id": "55d40d64-8c06-46e9-a13e-d1589dd4e3ab",
+      "Nom": "SAT\u00C9LITE NATURELLE",
+      "X": 370,
+      "Y": 610,
+      "Attributs": [
+        {
+          "Nom": "idSatelliteNaturelle",
+          "Type": "VARCHAR(50)",
+          "EstIdentifiant": true
+        }
+      ]
+    }
+  ],
+  "Associations": [
+    {
+      "Pattes": [
+        {
+          "EntiteId": "34224283-63d1-4e55-a564-af2e328a7677",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "33367cbd-2a1f-4f50-bcbb-1004110a1094",
+          "Cardinalite": "1,1",
+          "Role": ""
+        }
+      ],
+      "Id": "6bd15b18-5251-4620-b02d-37a108e294d0",
+      "Nom": "SYSTEME",
+      "X": 470,
+      "Y": 280,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "34224283-63d1-4e55-a564-af2e328a7677",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "9fc4552c-aa10-4224-be2e-4db008827c49",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "31b9a5aa-ab41-4887-9b63-f0ebef4cf150",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "55d40d64-8c06-46e9-a13e-d1589dd4e3ab",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "01a9ce52-a949-463e-91bd-64403965f4fd",
+      "Nom": "ROCHE",
+      "X": 190,
+      "Y": 250,
+      "Attributs": []
+    },
+    {
+      "Pattes": [
+        {
+          "EntiteId": "34224283-63d1-4e55-a564-af2e328a7677",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "01085a17-b37c-4c15-9f7e-a8ac6b736dd6",
+          "Cardinalite": "0,n",
+          "Role": ""
+        },
+        {
+          "EntiteId": "e4380171-a100-4792-9870-bb495495405e",
+          "Cardinalite": "1,n",
+          "Role": ""
+        }
+      ],
+      "Id": "5df4e44a-be62-4f71-9415-d7a703e35101",
+      "Nom": "GAZ",
+      "X": 770,
+      "Y": 280,
+      "Attributs": []
+    }
+  ]
+}

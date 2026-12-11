@@ -1,0 +1,1 @@
+{"v":2,"student":{"nom":"GABIN","prenom":"braconnier","classe":"sio 1a","id":"MCDS-NQY4","createdAt":1796985251598},"items":{},"firsts":{},"log":[{"t":1796985251598,"e":"start","p":"accueil","k":null,"d":{"id":"MCDS-NQY4"}},{"t":1796985251599,"e":"save","p":"accueil","k":null,"d":{"n":1}}],"ui":{"started":true,"saves":1,"fileAt":1796985251599,"fileSig":"895985019"}}
